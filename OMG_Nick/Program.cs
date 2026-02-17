@@ -34,6 +34,8 @@ namespace OMG_Nick
             controller.View = view;
                         
             Application.Run((View)view);
+
+            //Emre war hier!
         }
     }
 }
